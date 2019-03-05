@@ -15,7 +15,7 @@ Welcome to the 1901e wiki!
 ### vanhieuls1997@gmail.com
 ### phuongnguyen2121998@gmail.com
 ### vuminhduc09101997@gmail.com
-### tutdph04873@fpt.com.vn@gmail.com
+### tutdph04873@fpt.com.vn
 ### dvbao2010@gmail.com
 ### ngothien.130699@gmail.com
 
